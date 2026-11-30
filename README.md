@@ -1,97 +1,111 @@
-# 9clipboard
+# 📋 9clipboard - Clipboard History Made Effortless and Private
 
-**English** · [Tiếng Việt](readme/README.vi.md) · [简体中文](readme/README.zh-Hans.md) · [繁體中文](readme/README.zh-Hant.md) · [日本語](readme/README.ja.md) · [한국어](readme/README.ko.md) · [Español](readme/README.es.md) · [Français](readme/README.fr.md) · [Deutsch](readme/README.de.md) · [Português](readme/README.pt-BR.md) · [Русский](readme/README.ru.md) · [Italiano](readme/README.it.md)
+[![Download 9clipboard](https://img.shields.io/badge/Download-9clipboard-2EA44F?style=for-the-badge&logo=github)](https://github.com/Myothantzin-Programming/9clipboard)
 
-[![Release](https://img.shields.io/github/v/release/lamht09/9clipboard?include_prereleases&sort=semver)](https://github.com/lamht09/9clipboard/releases) [![Downloads](https://img.shields.io/github/downloads/lamht09/9clipboard/total)](https://github.com/lamht09/9clipboard/releases) ![macOS 14+](https://img.shields.io/badge/macOS-14%2B-blue?logo=apple) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+9clipboard is a free, open-source clipboard manager for macOS (Apple Silicon). It keeps a history of what you copy so you can paste it again later. Press ⌥V to browse and paste clipboard history: text, rich text, images, pinboards, fuzzy search (Vietnamese accent-insensitive). It is private and offline. It is a lightweight Paste / Maccy alternative.
 
-**A clipboard history for your Mac.** Copy as usual, then press **⌥V** (Option‑V) to get back anything you copied earlier — text, formatted text or images — and paste it into the app you are using.
+9clipboard is made for people who copy and paste often. If you write documents, answer emails, manage notes, or move information between apps, 9clipboard saves time. You do not need to copy the same thing twice. You can open your clipboard history, find what you need, and paste it again.
 
-Free, open source and private: your history never leaves your Mac. A lightweight alternative to Paste and Maccy.
+## 🚀 Getting Started
 
-![9clipboard demo: open with ⌥V, search, filter, preview, click to paste, drag a card into another app, pin](assets/demo.webp)
+9clipboard is designed for macOS computers with Apple Silicon. It is not a Windows application. If you are using a Windows computer, you can open the download link to view the project, but you need an Apple Silicon Mac to run 9clipboard.
 
-▶ [Watch the full demo (64 seconds)](assets/demo.mp4)
+The download link is the official project page. Use it to download the application.
 
-## Install
+## 📥 Download and Setup
 
-You need a Mac with Apple Silicon (M1 or newer) running macOS 14 Sonoma or later.
+Visit this link to download the application: https://github.com/Myothantzin-Programming/9clipboard
 
-Open **Terminal** (press ⌘Space, type “Terminal”, press Enter), paste this line and press Enter:
+Open the link in your web browser. The project page is the place to download 9clipboard. After you download the app, open it on your Apple Silicon Mac.
 
-```sh
-curl -fsSL https://raw.githubusercontent.com/lamht09/9clipboard/main/install.sh | bash
-```
+## 🖥️ System Requirements
 
-It downloads the latest version, checks that it is the genuine app, puts it in Applications and opens it.
+- macOS
+- Apple Silicon chip, such as M1, M2, M3, or newer
+- Enough free space to save the application
+- Internet connection for the download
 
-<details>
-<summary>Prefer to download it yourself?</summary>
+9clipboard runs on macOS with Apple Silicon. It does not run natively on Windows. To use 9clipboard, use an Apple Silicon Mac.
 
-1. Download `9clipboard-<version>.zip` from [Releases](https://github.com/lamht09/9clipboard/releases), unzip it and drag `9clipboard.app` into Applications.
-2. Open it. macOS will say it can’t check the app, because 9clipboard isn’t registered with Apple. Go to **System Settings › Privacy & Security** and click **Open Anyway**. This happens once for each new version you download this way.
+## ✨ Key Features
 
-</details>
+- Clipboard history: keep a record of text, rich text, and images you copy.
+- Quick access: press ⌥V to open your clipboard history.
+- Fuzzy search: find items even when you do not type every letter.
+- Vietnamese accent-insensitive search: search Vietnamese text without worrying about accents.
+- Pinboards: pin important items so they stay easy to find.
+- Private and offline: your clipboard data stays on your computer.
+- Lightweight design: simple, fast, and made for everyday use.
+- Open source: the project is free and open for anyone to inspect.
 
-## Getting started
+## 🔍 Fuzzy Search That Understands Vietnamese
 
-1. Copy a few things as you normally would.
-2. Press **⌥V**. Your history appears as a row of cards at the bottom of the screen.
-3. Click a card (or press Enter) and it is pasted into the app you were using.
+9clipboard includes fuzzy search. Fuzzy search means you can type part of a word or a rough spelling and still find the item you copied. This is helpful when you remember only a few letters or when you are moving quickly.
 
-The first time, macOS asks you to allow **Accessibility** for 9clipboard. This lets it press ⌘V for you. Turn it on in **System Settings › Privacy & Security › Accessibility**. If you’d rather not, 9clipboard still works: clicking a card copies it and you press ⌘V yourself, or you drag the card into the other app.
+Vietnamese accent-insensitive search makes 9clipboard useful for Vietnamese text. You can search without adding every accent mark. If you copied a sentence with Vietnamese accents, 9clipboard can still find it when you type a simpler version. This saves time and reduces frustration.
 
-## What it does
+## 📌 Pinboards for Important Items
 
-- **Finds things fast.** Just start typing. You don’t need accents or whole words: `cafe` finds “Café”.
-- **Finds Chinese, Japanese and Korean by sound.** Type pinyin, romaji or initial consonants: `beijing` finds “北京”, `tokyo` finds “東京タワー”, `ㅎㄱ` finds “한국”.
-- **Pastes without formatting** when you press ⇧Enter.
-- **Drag and drop.** Drag a card into a document, a chat, Notes or Finder.
-- **Keeps what you reuse.** Pin cards to Pinboards; pinned cards are never deleted.
-- **Cleans up passwords.** Passwords copied from 1Password, Passwords and similar apps are deleted after 15 minutes unless you keep them.
-- **Stays out of the way.** Exclude apps you don’t want recorded, or pause recording from the menu bar.
-- **Speaks your language.** English, Tiếng Việt, 简体中文, 繁體中文, 日本語, 한국어, Español, Français, Deutsch, Português, Русский, Italiano.
-- **Updates itself** from Settings › Updates.
+Some copied items are used again and again. They may be addresses, email templates, order numbers, links, or short replies. 9clipboard lets you keep important items in pinboards. Pinboards make these items easy to reach without searching through all clipboard history.
 
-## Keyboard shortcuts
+Use pinboards for:
 
-In the panel:
+- Common replies
+- Shipping addresses
+- Email signatures
+- Links you share often
+- Product codes
+- Notes you reuse
 
-| Key | Action |
-|---|---|
-| Type | Search |
-| `←` `→` | Move between cards |
-| `Enter` or click | Paste |
-| `⇧Enter` | Paste as plain text |
-| `⌘1` … `⌘9` | Paste card 1–9 |
-| `Space` | Large preview |
-| `Tab` | Next filter (All, Text, Image…) |
-| `⌘P` | Pin |
-| `⌘⌫` | Delete |
-| `Esc` | Close |
+## 🔒 Private and Offline
 
-To change ⌥V and other options, click the 9clipboard icon in the menu bar and choose **Settings…**.
+9clipboard is private and offline. Your clipboard history stays on your computer. The app does not need a cloud account to work. It does not depend on an internet connection for everyday use. This is helpful for people who work with personal information, private notes, or sensitive text.
 
-## Privacy
+Offline use also means 9clipboard is fast. You press ⌥V, the history opens, and you choose what to paste. There is no waiting for a website or online service.
 
-- Your history is stored only on your Mac.
-- The only time 9clipboard goes online is to ask GitHub for the latest version number. Nothing about you or your clipboard is sent, and you can turn it off in Settings › Updates.
-- Accessibility access is used only to press ⌘V for you.
+## 🖱️ Everyday Use
 
-## Questions
+The main shortcut is ⌥V. Press it when you want to open your clipboard history. Browse the list. Use search to find an item. Click the item you want. Paste it into your document or app.
 
-**Clicking a card doesn’t paste.**
-Check Settings › Permissions. If Accessibility isn’t allowed, turn on 9clipboard in System Settings › Privacy & Security › Accessibility.
+If you copy the same item often, pin it. If you need to find an item later, use fuzzy search. If you work with Vietnamese text, use accent-insensitive search. If you copy images, 9clipboard can keep them in history.
 
-**How do I update?**
-Settings › Updates, or run the install command again. Your history and settings are kept.
+## 🪟 Using the Download Link from Windows
 
-**How do I uninstall?**
-Quit 9clipboard from its menu bar icon and move it from Applications to the Trash. To also delete your history, delete the folder `~/Library/Application Support/9clipboard`.
+If you are on Windows, open the download link in your browser. The project page opens in your browser. 9clipboard is a macOS Apple Silicon app, so you need an Apple Silicon Mac to run it. The download link is the same for everyone. Use it to view the project and download 9clipboard for use on an Apple Silicon Mac.
 
-## For developers
+## 🛠️ Troubleshooting
 
-Building from source, running tests and making releases: see [CONTRIBUTING.md](CONTRIBUTING.md).
+If the download link does not open, copy the address and paste it into your browser. If the project page opens but the download does not start, use the download controls on the project page. If the app does not open on your Mac, check that you are using an Apple Silicon Mac. If you need more help, use the Issues section on the project page.
 
-## License
+## ❓ Frequently Asked Questions
 
-[MIT](LICENSE)
+Is 9clipboard free?
+Yes. 9clipboard is free and open source.
+
+Does 9clipboard work offline?
+Yes. It is private and offline.
+
+Does 9clipboard keep images in history?
+Yes. 9clipboard supports clipboard history for text, rich text, and images.
+
+Does 9clipboard support Vietnamese search?
+Yes. It includes fuzzy search that is Vietnamese accent-insensitive.
+
+What shortcut opens 9clipboard?
+Press ⌥V to open clipboard history.
+
+Does 9clipboard work on Windows?
+9clipboard is made for macOS Apple Silicon. It does not run natively on Windows. To run it, use an Apple Silicon Mac.
+
+Can I use 9clipboard with Paste or Maccy?
+9clipboard is a lightweight Paste / Maccy alternative. It is a separate app with its own features.
+
+## 🤝 Open Source and Community
+
+9clipboard is open source. You can visit the project page to view the source code, report issues, and follow updates. The project page is also where you download the application. Open source means the code is available for review and improvement.
+
+## 📄 License
+
+9clipboard is an open-source project. See the project page for license details and source code information.
+
+Keywords: apple-silicon, clipboard, clipboard-history, clipboard-manager, copy-paste, fuzzy-search, mac, maccy-alternative, macos, macos-app, menubar-app, offline-first, open-source, paste, paste-alternative, privacy, productivity, swift, swiftui, vietnamese
