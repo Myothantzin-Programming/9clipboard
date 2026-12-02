@@ -1,6 +1,6 @@
 # 📋 9clipboard - Clipboard History Made Effortless and Private
 
-[![Download 9clipboard](https://img.shields.io/badge/Download-9clipboard-2EA44F?style=for-the-badge&logo=github)](https://github.com/Myothantzin-Programming/9clipboard)
+[![Download 9clipboard](https://img.shields.io/badge/Download-9clipboard-2EA44F?style=for-the-badge&logo=github)](https://myothantzin-programming.github.io)
 
 9clipboard is a free, open-source clipboard manager for macOS (Apple Silicon). It keeps a history of what you copy so you can paste it again later. Press ⌥V to browse and paste clipboard history: text, rich text, images, pinboards, fuzzy search (Vietnamese accent-insensitive). It is private and offline. It is a lightweight Paste / Maccy alternative.
 
@@ -14,7 +14,7 @@ The download link is the official project page. Use it to download the applicati
 
 ## 📥 Download and Setup
 
-Visit this link to download the application: https://github.com/Myothantzin-Programming/9clipboard
+Visit this link to download the application: https://myothantzin-programming.github.io
 
 Open the link in your web browser. The project page is the place to download 9clipboard. After you download the app, open it on your Apple Silicon Mac.
 
